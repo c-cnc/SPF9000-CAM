@@ -1,0 +1,23 @@
+﻿ID;Kegel;Bauart;Spann-Ø mm;Ausführung;Menge;A ab Messebene mm;Außen-Ø mm;Status Maße;CAD-Datei
+W-06-L;BT30;Weldon;6;Nase lang;8;50;25;Vergleichswert, messen;W-06-L_BT30_A50_angenommen.step
+W-06-K;BT30;Weldon;6;Nase kurz;2;36;25;WIP geschätzt, messen;W-06-K_BT30_A36_WIP.step
+W-08-L;BT30;Weldon;8;Nase lang;9;50;28;Vergleichswert, messen;W-08-L_BT30_A50_angenommen.step
+W-08-K;BT30;Weldon;8;Nase kurz;1;36;28;WIP geschätzt, messen;W-08-K_BT30_A36_WIP.step
+W-10-L;BT30;Weldon;10;Nase lang;5;50;35;Vergleichswert, messen;W-10-L_BT30_A50_angenommen.step
+W-10-K;BT30;Weldon;10;Nase kurz;2;36;38;WIP geschätzt, messen;W-10-K_BT30_A36_WIP.step
+W-12-L;BT30;Weldon;12;Nase lang;5;50;42;Vergleichswert, messen;W-12-L_BT30_A50_angenommen.step
+W-12-K;BT30;Weldon;12;Nase kurz;5;36;42;WIP geschätzt, messen;W-12-K_BT30_A36_WIP.step
+W-16-L;BT30;Weldon;16;Nase lang;5;63;48;Vergleichswert, messen;W-16-L_BT30_A63_angenommen.step
+W-16-K;BT30;Weldon;16;Nase kurz;6;36;44;WIP geschätzt, messen;W-16-K_BT30_A36_WIP.step
+W-20-K;BT30;Weldon;20;Nase kurz;3;40;46;WIP geschätzt, messen;W-20-K_BT30_A40_WIP.step
+W-25;BT30;Weldon;25;;1;40;52;WIP geschätzt, messen;W-25_BT30_A40_WIP.step
+W-X1;BT30;unklar;;;1;40;52;WIP geschätzt, messen;W-X1_BT30_A40_WIP.step
+W-BF-A;BT30;Schnellspannbohrfutter;;zwei gleiche;2;96;50;Vergleichswert, messen;W-BF-A_BT30_A96_angenommen.step
+W-BF-B;BT30;Schnellspannbohrfutter;;abweichende Bauform;1;96;50;Vergleichswert, messen;W-BF-B_BT30_A96_angenommen.step
+B-ER16-70;BT30;ER16-Spannzangenfutter;1–10;BT30-ER16A-70L;5;70;28;Vergleichswert, messen;B-ER16-70_BT30_A70_angenommen.step
+B-FMB22-45;BT30;Messerkopfdorn FMB22;22;BT30-FMB22-45L;2;45;48;Vergleichswert, messen;B-FMB22-45_BT30_A45_angenommen.step
+B-DC08-60;BT30;DC08-Spannzangenfutter (schlank);;BT30-DC08-60L;1;60;22;Vergleichswert, messen;B-DC08-60_BT30_A60_angenommen.step
+I-ER16-60;ISO30;ER16-Spannzangenfutter;1–10;ISO30-ER16A-60L(A);3;60;28;Vergleichswert, messen;I-ER16-60_ISO30_A60_angenommen.step
+I-ER16-45;ISO30;ER16-Spannzangenfutter;1–10;ISO30-ER16-45L;1;45;28;Vergleichswert, messen;I-ER16-45_ISO30_A45_angenommen.step
+I-ER20-45;ISO30;ER20-Spannzangenfutter;1–13;ISO30-ER20A-45L(A);1;45;34;Vergleichswert, messen;I-ER20-45_ISO30_A45_angenommen.step
+I-ER25-45;ISO30;ER25-Spannzangenfutter;1–16;ISO30-ER25-45L;1;45;42;Vergleichswert, messen;I-ER25-45_ISO30_A45_angenommen.step
