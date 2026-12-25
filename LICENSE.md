@@ -1,6 +1,6 @@
 # Lizenz
 
-Required Notice: Copyright (c) 2026 c-cnc (https://github.com/c-cnc)
+Required Notice: Copyright (c) 2026 Christian Sambol (https://github.com/c-cnc)
 
 | Was | Lizenz |
 |---|---|

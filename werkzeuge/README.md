@@ -6,4 +6,8 @@
 
 In Fusion den Halter im Werkzeug anlegen (Werkzeugbibliothek > Halter) nach den Maßen der Liste.
 
-Die Werkzeugbibliothek selbst fehlt hier noch.
+## Werkzeugbibliothek: `bibliothek/`
+
+Fusion-Bibliotheken der Werkstatt, je Werkzeugart eine Datei. In Fusion: Werkzeugbibliothek > Importieren.
+
+Die Schnittwerte darin sind Voreinstellungen aus der Praxis, für die SPF9000 **nicht systematisch geprüft**. Fräserlängen und Halter vor dem Verwenden kontrollieren.

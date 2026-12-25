@@ -1,6 +1,8 @@
 # Vorlagen
 
-Die CAM-Vorlagen je Werkstoff (Stahl, Aluminium, Rostfrei) **fehlen noch**: Schnittwerte sind noch nicht festgelegt.
+Die CAM-Vorlagen je Werkstoff (Stahl, Aluminium, Rostfrei) **fehlen noch**. Schnittwerte je Werkzeug stehen als Voreinstellungen in [../werkzeuge/bibliothek/](../werkzeuge/README.md).
+
+Die Setup-Vorlage für die 4. Achse folgt.
 
 ## Toleranz je Operation
 

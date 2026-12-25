@@ -1,0 +1,151 @@
+{
+ "data": [
+  {
+   "BMC": "hss",
+   "description": "Makita 4mm",
+   "expressions": {
+    "tool_bodyLength": "42 mm",
+    "tool_description": "'Makita 4mm'",
+    "tool_diameter": "4 mm",
+    "tool_fluteLength": "35 mm",
+    "tool_number": "34",
+    "tool_overallLength": "75 mm",
+    "tool_shoulderLength": "35 mm",
+    "tool_vendor": "'Makita'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 4,
+    "HAND": true,
+    "LB": 42,
+    "LCF": 35,
+    "NOF": 2,
+    "OAL": 75,
+    "SFDM": 4,
+    "SIG": 118,
+    "assemblyGaugeLength": 42,
+    "shoulder-length": 35
+   },
+   "guid": "16e7d8cb-dae9-4e53-82ca-ded7182f96d4",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 34,
+    "length-offset": 34,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 34,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.1 mm",
+       "tool_spindleSpeed": "6000 rpm",
+       "tool_useFeedPerRevolution": "true"
+      },
+      "f_n": 0.1,
+      "f_n_retract": 0.5,
+      "guid": "00a5def2-8e1e-4b59-a0d8-6f4334cb5d6e",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 6000,
+      "name": "Alu",
+      "tool-coolant": "flood",
+      "use-feed-per-revolution": true,
+      "v_c": 75.39822368615503
+     }
+    ]
+   },
+   "type": "drill",
+   "unit": "millimeters",
+   "vendor": "Makita"
+  },
+  {
+   "BMC": "hss",
+   "description": "",
+   "expressions": {
+    "tool_bodyLength": "32 mm",
+    "tool_diameter": "6 mm",
+    "tool_fluteLength": "6 mm",
+    "tool_overallLength": "50 mm",
+    "tool_shaftDiameter": "6 mm",
+    "tool_shoulderLength": "6 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 6,
+    "HAND": true,
+    "LB": 32,
+    "LCF": 6,
+    "NOF": 2,
+    "OAL": 50,
+    "SFDM": 6,
+    "TA": 45,
+    "assemblyGaugeLength": 32,
+    "shoulder-diameter": 6,
+    "shoulder-length": 6,
+    "tip-diameter": 0
+   },
+   "guid": "208e3135-7d38-4cf3-9e45-c35d5e554e2f",
+   "last_modified": 1727725644229,
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 2,
+    "length-offset": 2,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 2,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "reference_guid": "<NEW TOOL GUID>",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.04 mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting",
+       "tool_spindleSpeed": "18000 rpm"
+      },
+      "f_n": 0.04,
+      "f_z": 0.04,
+      "guid": "000b8783-7c8b-4440-8933-315ab91a3e63",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 18000,
+      "n_ramp": 18000,
+      "name": "Vorgabe-Voreinstellung",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 339.29200658769764,
+      "v_f": 1440,
+      "v_f_leadIn": 1440,
+      "v_f_leadOut": 1440,
+      "v_f_plunge": 720,
+      "v_f_ramp": 1440,
+      "v_f_transition": 1440
+     }
+    ]
+   },
+   "type": "chamfer mill",
+   "unit": "millimeters",
+   "vendor": ""
+  }
+ ],
+ "version": 35
+}

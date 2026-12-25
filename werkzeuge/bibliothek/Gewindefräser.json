@@ -1,0 +1,321 @@
+{
+ "data": [
+  {
+   "BMC": "carbide",
+   "description": "M8- D6 L50",
+   "expressions": {
+    "tool_bodyLength": "30 mm",
+    "tool_description": "'M8- D6 L50'",
+    "tool_diameter": "5.9 mm",
+    "tool_fluteLength": "1.25 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "90",
+    "tool_numberOfFlutes": "4",
+    "tool_numberOfTeeth": "1",
+    "tool_productLink": "'https://de.aliexpress.com/item/1005005985179031.html'",
+    "tool_shaftDiameter": "6 mm",
+    "tool_shoulderLength": "25 mm",
+    "tool_threadPitch": "1.25 mm",
+    "tool_vendor": "'WALTETAP'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 5.9,
+    "HAND": true,
+    "LB": 30,
+    "LCF": 1.25,
+    "NOF": 4,
+    "NT": 1,
+    "OAL": 50,
+    "SFDM": 6,
+    "TP": 1.25,
+    "TPN": 1.25,
+    "TPX": 1.25,
+    "assemblyGaugeLength": 30,
+    "shoulder-diameter": 3.734936490538903,
+    "shoulder-length": 25,
+    "thread-profile-angle": 60,
+    "thread-tip-type": "point"
+   },
+   "guid": "d67d2c77-4605-4403-ba99-8c4885c7582f",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 90,
+    "length-offset": 90,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 90,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "https://de.aliexpress.com/item/1005005985179031.html",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPlunge": "500 mmpm",
+       "tool_feedRamp": "1000 mmpm",
+       "tool_surfaceSpeed": "150 mpm"
+      },
+      "f_n": 0.06178465552059929,
+      "f_z": 0.030892327760299643,
+      "guid": "e0244051-847b-482b-ad7c-4c1cbe3e0396",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 8092.624225011626,
+      "n_ramp": 8092.624225011626,
+      "name": "Vorgabe-Voreinstellung",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 150,
+      "v_f": 1000,
+      "v_f_leadIn": 1000,
+      "v_f_leadOut": 1000,
+      "v_f_plunge": 500,
+      "v_f_ramp": 1000,
+      "v_f_transition": 1000
+     }
+    ]
+   },
+   "type": "thread mill",
+   "unit": "millimeters",
+   "vendor": "WALTETAP"
+  },
+  {
+   "BMC": "carbide",
+   "description": "M10 D8 60L",
+   "expressions": {
+    "tool_bodyLength": "35 mm",
+    "tool_description": "'M10 D8 60L'",
+    "tool_diameter": "7.9 mm",
+    "tool_fluteLength": "1.5 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "91",
+    "tool_numberOfFlutes": "4",
+    "tool_overallLength": "60 mm",
+    "tool_productId": "'WALTETAP'",
+    "tool_productLink": "'https://de.aliexpress.com/item/1005005985179031.html'",
+    "tool_shaftDiameter": "8 mm",
+    "tool_threadPitch": "1.5 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 7.9,
+    "HAND": true,
+    "LB": 35,
+    "LCF": 1.5,
+    "NOF": 4,
+    "NT": 1,
+    "OAL": 60,
+    "SFDM": 8,
+    "TP": 1.5,
+    "TPN": 1.5,
+    "TPX": 1.5,
+    "assemblyGaugeLength": 35,
+    "shoulder-diameter": 5.301923788646684,
+    "shoulder-length": 30,
+    "thread-profile-angle": 60,
+    "thread-tip-type": "point"
+   },
+   "guid": "0958f80e-ff0d-460e-8d2b-97737b94b494",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 91,
+    "length-offset": 91,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 91,
+    "turret": 0
+   },
+   "product-id": "WALTETAP",
+   "product-link": "https://de.aliexpress.com/item/1005005985179031.html",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerTooth": "0.03 mm",
+       "tool_feedPlunge": "500 mmpm",
+       "tool_feedRamp": "tool_feedCutting",
+       "tool_surfaceSpeed": "175 mpm"
+      },
+      "f_n": 0.07091023418102677,
+      "f_z": 0.03,
+      "guid": "1e697370-5a84-4dda-bcaf-131775558ff0",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 7051.168364830805,
+      "n_ramp": 7051.168364830805,
+      "name": "Vorgabe-Voreinstellung",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 175,
+      "v_f": 846.1402037796965,
+      "v_f_leadIn": 846.1402037796965,
+      "v_f_leadOut": 846.1402037796965,
+      "v_f_plunge": 500,
+      "v_f_ramp": 846.1402037796965,
+      "v_f_transition": 846.1402037796965
+     }
+    ]
+   },
+   "type": "thread mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "carbide",
+   "description": "M12 D10 75L",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_bodyLength": "50 mm",
+    "tool_description": "'M12 D10 75L'",
+    "tool_diameter": "9.975 mm",
+    "tool_fluteLength": "1.75 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "92",
+    "tool_numberOfFlutes": "4",
+    "tool_numberOfTeeth": "1",
+    "tool_overallLength": "75 mm",
+    "tool_productId": "'WALTETAP'",
+    "tool_productLink": "'https://de.aliexpress.com/item/1005005985179031.html'",
+    "tool_shaftDiameter": "10 mm",
+    "tool_shoulderLength": "40 mm",
+    "tool_threadPitch": "1.75 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 9.975,
+    "HAND": true,
+    "LB": 50,
+    "LCF": 1.75,
+    "NOF": 4,
+    "NT": 1,
+    "OAL": 75,
+    "SFDM": 10,
+    "TP": 1.75,
+    "assemblyGaugeLength": 71.999,
+    "shoulder-diameter": 6.943911086754463,
+    "shoulder-length": 40,
+    "thread-profile-angle": 60
+   },
+   "guid": "95a4ab99-b286-4819-97ed-b67fd6c41933",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 92,
+    "length-offset": 92,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 92,
+    "turret": 0
+   },
+   "product-id": "WALTETAP",
+   "product-link": "https://de.aliexpress.com/item/1005005985179031.html",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerTooth": "0.03 mm",
+       "tool_feedPlunge": "500 mmpm",
+       "tool_feedRamp": "tool_feedCutting",
+       "tool_surfaceSpeed": "200 mpm"
+      },
+      "f_n": 0.07834346679889545,
+      "f_z": 0.03,
+      "guid": "1e697370-5a84-4dda-bcaf-131775558ff0",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 6382.15310644192,
+      "n_ramp": 6382.15310644192,
+      "name": "Vorgabe-Voreinstellung",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 200,
+      "v_f": 765.8583727730303,
+      "v_f_leadIn": 765.8583727730303,
+      "v_f_leadOut": 765.8583727730303,
+      "v_f_plunge": 500,
+      "v_f_ramp": 765.8583727730303,
+      "v_f_transition": 765.8583727730303
+     }
+    ]
+   },
+   "type": "thread mill",
+   "unit": "millimeters",
+   "vendor": ""
+  }
+ ],
+ "version": 35
+}

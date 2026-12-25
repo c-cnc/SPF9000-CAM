@@ -1,0 +1,968 @@
+{
+ "data": [
+  {
+   "BMC": "carbide",
+   "description": "dlc einzahn lang 22",
+   "expressions": {
+    "tool_bodyLength": "26 mm",
+    "tool_description": "'dlc einzahn lang 22'",
+    "tool_fluteLength": "22 mm",
+    "tool_material": "'carbide'",
+    "tool_numberOfFlutes": "1",
+    "tool_overallLength": "50 mm",
+    "tool_shoulderLength": "22 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 6,
+    "HAND": true,
+    "LB": 26,
+    "LCF": 22,
+    "NOF": 1,
+    "OAL": 50,
+    "SFDM": 6,
+    "assemblyGaugeLength": 26,
+    "shoulder-diameter": 6,
+    "shoulder-length": 22
+   },
+   "guid": "0b7f56b6-aec3-4384-a61d-599a37e764aa",
+   "last_modified": 1727706507360,
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 1,
+    "length-offset": 1,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 1,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "reference_guid": "<NEW TOOL GUID>",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.03 mm",
+       "tool_feedPerTooth": "0.05 mm",
+       "tool_feedRamp": "tool_feedCutting*0.66",
+       "tool_spindleSpeed": "18000 rpm"
+      },
+      "f_n": 0.03,
+      "f_z": 0.05,
+      "guid": "353a9263-1cf2-4f20-a0de-9c5113a992e4",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 18000,
+      "n_ramp": 18000,
+      "name": "Vorgabe-Voreinstellung",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 339.29200658769764,
+      "v_f": 900,
+      "v_f_leadIn": 900,
+      "v_f_leadOut": 900,
+      "v_f_plunge": 540,
+      "v_f_ramp": 594,
+      "v_f_transition": 900
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "carbide",
+   "description": "8mm Stahl HRC50 4 schneider beschichtet AlTiN (Schwarz) 35°",
+   "expressions": {
+    "tool_bodyLength": "28 mm",
+    "tool_description": "'8mm Stahl HRC50 4 schneider beschichtet AlTiN (Schwarz) 35°'",
+    "tool_diameter": "8 mm",
+    "tool_fluteLength": "20 mm",
+    "tool_material": "'carbide'",
+    "tool_numberOfFlutes": "4",
+    "tool_overallLength": "60 mm",
+    "tool_shaftDiameter": "8 mm",
+    "tool_shoulderLength": "20 mm",
+    "tool_vendor": "'XUHAN - Ali'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 8,
+    "HAND": true,
+    "LB": 28,
+    "LCF": 20,
+    "NOF": 4,
+    "OAL": 60,
+    "SFDM": 8,
+    "assemblyGaugeLength": 28,
+    "shoulder-diameter": 8,
+    "shoulder-length": 20
+   },
+   "guid": "6b0c68bb-097c-4a2a-bc31-c4a418dae20d",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 2,
+    "length-offset": 2,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 2,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "(0.025*4) mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting",
+       "tool_surfaceSpeed": "150 mpm"
+      },
+      "f_n": 0.1,
+      "f_z": 0.04,
+      "guid": "08aa58c2-5cc4-4a45-9282-5d7b027140b7",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 5968.310365946075,
+      "n_ramp": 5968.310365946075,
+      "name": "Stahl vollnut (Werten von hoffman)",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 150,
+      "v_f": 954.929658551372,
+      "v_f_leadIn": 954.929658551372,
+      "v_f_leadOut": 954.929658551372,
+      "v_f_plunge": 596.8310365946076,
+      "v_f_ramp": 954.929658551372,
+      "v_f_transition": 954.929658551372
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": "XUHAN - Ali"
+  },
+  {
+   "BMC": "carbide",
+   "description": "ALU 3Fl HRC66 DLC",
+   "expressions": {
+    "tool_bodyLength": "40 mm",
+    "tool_description": "'ALU 3Fl HRC66 DLC'",
+    "tool_fluteLength": "30 mm",
+    "tool_material": "'carbide'",
+    "tool_numberOfFlutes": "3",
+    "tool_overallLength": "75 mm",
+    "tool_shoulderLength": "30 mm",
+    "tool_vendor": "'CNC MILLING CUTTER STORE'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 6,
+    "HAND": true,
+    "LB": 40,
+    "LCF": 30,
+    "NOF": 3,
+    "OAL": 75,
+    "SFDM": 6,
+    "assemblyGaugeLength": 40,
+    "shoulder-diameter": 6,
+    "shoulder-length": 30
+   },
+   "guid": "fcdff56a-73ec-4cf7-81e3-b410affb9e23",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 3,
+    "length-offset": 3,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 3,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.07 mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting*0.7",
+       "tool_surfaceSpeed": "190 mpm"
+      },
+      "f_n": 0.07,
+      "f_z": 0.04,
+      "guid": "3cf79087-b474-4f00-9315-538591787c0c",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 10079.813062486704,
+      "n_ramp": 10079.813062486704,
+      "name": "Alu",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 190,
+      "v_f": 1209.5775674984045,
+      "v_f_leadIn": 1209.5775674984045,
+      "v_f_leadOut": 1209.5775674984045,
+      "v_f_plunge": 705.5869143740694,
+      "v_f_ramp": 846.704297248883,
+      "v_f_transition": 1209.5775674984045
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": "CNC MILLING CUTTER STORE"
+  },
+  {
+   "BMC": "carbide",
+   "description": "6mm Stahl HRC55 4 schneider beschichtet AlSiN(Kupfern) 35°",
+   "expressions": {
+    "tool_bodyLength": "24 mm",
+    "tool_description": "'6mm Stahl HRC55 4 schneider beschichtet AlSiN(Kupfern) 35°'",
+    "tool_diameter": "6 mm",
+    "tool_fluteLength": "18 mm",
+    "tool_material": "'carbide'",
+    "tool_numberOfFlutes": "4",
+    "tool_overallLength": "50 mm",
+    "tool_productLink": "'https://de.aliexpress.com/item/1005006043218938.html'",
+    "tool_shaftDiameter": "6 mm",
+    "tool_shoulderLength": "18 mm",
+    "tool_vendor": "'KaKaroot - Ali'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 6,
+    "HAND": true,
+    "LB": 24,
+    "LCF": 18,
+    "NOF": 4,
+    "OAL": 50,
+    "SFDM": 6,
+    "assemblyGaugeLength": 24,
+    "shoulder-diameter": 6,
+    "shoulder-length": 18
+   },
+   "guid": "c030f753-ed2e-4794-9f4f-ef0ec82a36d1",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 2,
+    "length-offset": 2,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 2,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "https://de.aliexpress.com/item/1005006043218938.html",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "(0.025*4) mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting",
+       "tool_surfaceSpeed": "150 mpm"
+      },
+      "f_n": 0.1,
+      "f_z": 0.04,
+      "guid": "08aa58c2-5cc4-4a45-9282-5d7b027140b7",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 7957.747154594767,
+      "n_ramp": 7957.747154594767,
+      "name": "Stahl vollnut (Werten von hoffman)",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 150,
+      "v_f": 1273.2395447351628,
+      "v_f_leadIn": 1273.2395447351628,
+      "v_f_leadOut": 1273.2395447351628,
+      "v_f_plunge": 795.7747154594767,
+      "v_f_ramp": 1273.2395447351628,
+      "v_f_transition": 1273.2395447351628
+     },
+     {
+      "expressions": {
+       "tool_feedCutting": "730 mmpm",
+       "tool_feedPerRevolution": "(0.02*4) mm",
+       "tool_feedRamp": "tool_feedCutting",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_spindleSpeed": "6500 rpm",
+       "tool_stepdown": "tool_fluteLength *0.5",
+       "tool_stepover": "tool_diameter * 0.08",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.08,
+      "f_z": 0.028076923076923083,
+      "guid": "ba27a6db-f535-4f3e-ac1b-32e7fd097c85",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 6500,
+      "n_ramp": 6500,
+      "name": "Ali - HRC55-TiSiN(Kupfern)(für Stahl)",
+      "ramp-angle": 1.5,
+      "stepdown": 9,
+      "stepover": 0.48,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 122.52211349000191,
+      "v_f": 730,
+      "v_f_leadIn": 730,
+      "v_f_leadOut": 730,
+      "v_f_plunge": 520,
+      "v_f_ramp": 730,
+      "v_f_transition": 730
+     },
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "(0.02*4) mm",
+       "tool_feedPerTooth": "0.0175 mm",
+       "tool_feedRamp": "tool_feedCutting",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_spindleSpeed": "6500 rpm",
+       "tool_stepdown": "3 mm",
+       "tool_stepover": "6 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "false"
+      },
+      "f_n": 0.08,
+      "f_z": 0.0175,
+      "guid": "7eac6617-9833-473a-9565-af67043f3e8e",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 6500,
+      "n_ramp": 6500,
+      "name": "Angepasst für vollnut",
+      "ramp-angle": 1.5,
+      "stepdown": 3,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": false,
+      "v_c": 122.52211349000191,
+      "v_f": 455,
+      "v_f_leadIn": 455,
+      "v_f_leadOut": 455,
+      "v_f_plunge": 520,
+      "v_f_ramp": 455,
+      "v_f_transition": 455
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": "KaKaroot - Ali"
+  },
+  {
+   "BMC": "carbide",
+   "description": "ALU 3fl HRC55 Blank",
+   "expressions": {
+    "tool_bodyLength": "32 mm",
+    "tool_description": "'ALU 3fl HRC55 Blank'",
+    "tool_fluteLength": "17 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "13",
+    "tool_numberOfFlutes": "3",
+    "tool_overallLength": "50 mm",
+    "tool_productLink": "'https://de.aliexpress.com/item/1005005594645958.html'",
+    "tool_shoulderLength": "17 mm",
+    "tool_vendor": "'XUHAN'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 6,
+    "HAND": true,
+    "LB": 32,
+    "LCF": 17,
+    "NOF": 3,
+    "OAL": 50,
+    "SFDM": 6,
+    "assemblyGaugeLength": 32,
+    "shoulder-diameter": 6,
+    "shoulder-length": 17
+   },
+   "guid": "50c4f1e9-a8a1-4229-84ec-a14210002a3d",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 13,
+    "length-offset": 13,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 13,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "https://de.aliexpress.com/item/1005005594645958.html",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.07 mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting*0.7",
+       "tool_surfaceSpeed": "190 mpm"
+      },
+      "f_n": 0.07,
+      "f_z": 0.04,
+      "guid": "3cf79087-b474-4f00-9315-538591787c0c",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 10079.813062486704,
+      "n_ramp": 10079.813062486704,
+      "name": "Alu",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 190,
+      "v_f": 1209.5775674984045,
+      "v_f_leadIn": 1209.5775674984045,
+      "v_f_leadOut": 1209.5775674984045,
+      "v_f_plunge": 705.5869143740694,
+      "v_f_ramp": 846.704297248883,
+      "v_f_transition": 1209.5775674984045
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": "XUHAN"
+  },
+  {
+   "BMC": "carbide",
+   "description": "ALU DLC",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_bodyLength": "50 mm",
+    "tool_description": "'ALU DLC'",
+    "tool_diameter": "12 mm",
+    "tool_fluteLength": "45 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "15",
+    "tool_numberOfFlutes": "3",
+    "tool_overallLength": "100 mm",
+    "tool_productLink": "'https://de.aliexpress.com/item/1005005600637660.html'",
+    "tool_shoulderLength": "45 mm",
+    "tool_vendor": "'XUHAN'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 12,
+    "HAND": true,
+    "LB": 50,
+    "LCF": 45,
+    "NOF": 3,
+    "OAL": 100,
+    "SFDM": 12,
+    "assemblyGaugeLength": 71.999,
+    "shoulder-diameter": 12,
+    "shoulder-length": 45
+   },
+   "guid": "731cb4be-4c9b-43cf-b5ac-9b17ebb74e98",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 15,
+    "length-offset": 15,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 15,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "https://de.aliexpress.com/item/1005005600637660.html",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.07 mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting*0.7",
+       "tool_surfaceSpeed": "190 mpm"
+      },
+      "f_n": 0.07,
+      "f_z": 0.04,
+      "guid": "3cf79087-b474-4f00-9315-538591787c0c",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 5039.906531243352,
+      "n_ramp": 5039.906531243352,
+      "name": "Alu",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 190,
+      "v_f": 604.7887837492023,
+      "v_f_leadIn": 604.7887837492023,
+      "v_f_leadOut": 604.7887837492023,
+      "v_f_plunge": 352.7934571870347,
+      "v_f_ramp": 423.3521486244415,
+      "v_f_transition": 604.7887837492023
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": "XUHAN"
+  },
+  {
+   "BMC": "carbide",
+   "description": "ALU DLC",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_bodyLength": "50 mm",
+    "tool_description": "'ALU DLC'",
+    "tool_diameter": "10 mm",
+    "tool_fluteLength": "40 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "14",
+    "tool_numberOfFlutes": "3",
+    "tool_overallLength": "100 mm",
+    "tool_productLink": "'https://de.aliexpress.com/item/1005005600637660.html'",
+    "tool_shoulderLength": "40 mm",
+    "tool_vendor": "'XUHAN'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 10,
+    "HAND": true,
+    "LB": 50,
+    "LCF": 40,
+    "NOF": 3,
+    "OAL": 100,
+    "SFDM": 10,
+    "assemblyGaugeLength": 71.999,
+    "shoulder-diameter": 10,
+    "shoulder-length": 40
+   },
+   "guid": "01b7bee2-b66e-401e-8da5-321451bbcba2",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 14,
+    "length-offset": 14,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 14,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "https://de.aliexpress.com/item/1005005600637660.html",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.07 mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting*0.7",
+       "tool_surfaceSpeed": "190 mpm"
+      },
+      "f_n": 0.07,
+      "f_z": 0.04,
+      "guid": "3cf79087-b474-4f00-9315-538591787c0c",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 6047.887837492022,
+      "n_ramp": 6047.887837492022,
+      "name": "Alu",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 190,
+      "v_f": 725.7465404990428,
+      "v_f_leadIn": 725.7465404990428,
+      "v_f_leadOut": 725.7465404990428,
+      "v_f_plunge": 423.3521486244416,
+      "v_f_ramp": 508.0225783493299,
+      "v_f_transition": 725.7465404990428
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": "XUHAN"
+  },
+  {
+   "BMC": "carbide",
+   "description": "6mm 2Z Holz Straight",
+   "expressions": {
+    "tool_bodyLength": "30 mm",
+    "tool_description": "'6mm 2Z Holz Straight'",
+    "tool_fluteLength": "25 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "12",
+    "tool_numberOfFlutes": "2",
+    "tool_overallLength": "50 mm",
+    "tool_productLink": "''",
+    "tool_shoulderLength": "25 mm",
+    "tool_vendor": "''"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 6,
+    "HAND": true,
+    "LB": 30,
+    "LCF": 25,
+    "NOF": 2,
+    "OAL": 50,
+    "SFDM": 6,
+    "assemblyGaugeLength": 30,
+    "shoulder-diameter": 6,
+    "shoulder-length": 25
+   },
+   "guid": "021e3752-a140-46a7-ab0f-789cbfd6fd3f",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 12,
+    "length-offset": 12,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 12,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_coolant": "'disabled'",
+       "tool_feedCutting": "2500 mmpm",
+       "tool_feedPerRevolution": "0.06 mm",
+       "tool_feedRamp": "2500 mmpm",
+       "tool_rampAngle": "4 degrees",
+       "tool_spindleSpeed": "18000 rpm",
+       "tool_stepdown": "6 mm",
+       "tool_stepover": "4 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.06,
+      "f_z": 0.06944444444444446,
+      "guid": "3cf79087-b474-4f00-9315-538591787c0c",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 18000,
+      "n_ramp": 18000,
+      "name": "Holz-Schrupp",
+      "ramp-angle": 4,
+      "stepdown": 6,
+      "stepover": 4,
+      "strategies": {
+       "finishing": [],
+       "roughing": [
+        "adaptive2d",
+        "contour2d",
+        "pocket2d",
+        "slot",
+        "face"
+       ]
+      },
+      "tool-coolant": "disabled",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 339.29200658769764,
+      "v_f": 2500,
+      "v_f_leadIn": 2500,
+      "v_f_leadOut": 2500,
+      "v_f_plunge": 1080,
+      "v_f_ramp": 2500,
+      "v_f_transition": 2500
+     },
+     {
+      "expressions": {
+       "tool_coolant": "'disabled'",
+       "tool_feedPerTooth": "0.06 mm",
+       "tool_feedPlunge": "1000 mmpm",
+       "tool_feedRamp": "tool_feedCutting*0.9",
+       "tool_spindleSpeed": "18000 rpm",
+       "tool_stepdown": "6 mm",
+       "tool_stepover": "0.5 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.05555555555555555,
+      "f_z": 0.06,
+      "guid": "c0de8ee0-ed48-4a7e-ba35-15729b87dc7e",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 18000,
+      "n_ramp": 18000,
+      "name": "Holz Schlicht",
+      "ramp-angle": 2,
+      "stepdown": 6,
+      "stepover": 0.5,
+      "strategies": {
+       "finishing": [],
+       "roughing": [
+        "adaptive2d",
+        "contour2d",
+        "pocket2d",
+        "slot",
+        "face"
+       ]
+      },
+      "tool-coolant": "disabled",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 339.29200658769764,
+      "v_f": 2160,
+      "v_f_leadIn": 2160,
+      "v_f_leadOut": 2160,
+      "v_f_plunge": 1000,
+      "v_f_ramp": 1944,
+      "v_f_transition": 2160
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "carbide",
+   "description": "2z ALU HRC55 Blank",
+   "expressions": {
+    "tool_bodyLength": "30 mm",
+    "tool_description": "'2z ALU HRC55 Blank'",
+    "tool_fluteLength": "17 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "12",
+    "tool_numberOfFlutes": "2",
+    "tool_overallLength": "50 mm",
+    "tool_productLink": "''",
+    "tool_shoulderLength": "17 mm",
+    "tool_vendor": "'XUHAN'"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 6,
+    "HAND": true,
+    "LB": 30,
+    "LCF": 17,
+    "NOF": 2,
+    "OAL": 50,
+    "SFDM": 6,
+    "assemblyGaugeLength": 30,
+    "shoulder-diameter": 6,
+    "shoulder-length": 17
+   },
+   "guid": "c6c3f726-4ead-439c-ae7d-706dd8b83bcf",
+   "last_modified": 1787219421444,
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 12,
+    "length-offset": 12,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 12,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "reference_guid": "021e3752-a140-46a7-ab0f-789cbfd6fd3f",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.07 mm",
+       "tool_feedPerTooth": "0.04 mm",
+       "tool_feedRamp": "tool_feedCutting*0.7",
+       "tool_surfaceSpeed": "190 mpm"
+      },
+      "f_n": 0.07,
+      "f_z": 0.04,
+      "guid": "3cf79087-b474-4f00-9315-538591787c0c",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 10079.813062486704,
+      "n_ramp": 10079.813062486704,
+      "name": "Alu",
+      "ramp-angle": 2,
+      "tool-coolant": "flood",
+      "use-stepdown": false,
+      "use-stepover": false,
+      "v_c": 190,
+      "v_f": 806.3850449989363,
+      "v_f_leadIn": 806.3850449989363,
+      "v_f_leadOut": 806.3850449989363,
+      "v_f_plunge": 705.5869143740694,
+      "v_f_ramp": 564.4695314992554,
+      "v_f_transition": 806.3850449989363
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": "XUHAN"
+  }
+ ],
+ "version": 36
+}

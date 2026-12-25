@@ -1,4 +1,4 @@
-# SPF9000 CAM
+# SPF9000-CAM
 
 Alles, um am eigenen Rechner ein Teil für die Fräse SPF9000 (LinuxCNC) in Fusion vorzubereiten.
 
@@ -18,6 +18,10 @@ Die kostenlose Fusion-Lizenz für Privatnutzer kann nach Autodesks Angaben keine
 
 Claude Code und andere lesen [CLAUDE.md](CLAUDE.md) bzw. [AGENTS.md](AGENTS.md).
 
+## Was erzeugt wird
+
+`werkzeuge/halter*`, `werkzeuge/bibliothek/`, `post/*.cps`, `maschine/*.mch`, `tools/` und `linuxcnc/` entstehen beim Betreiber aus seinen Quellen. Hier nicht von Hand ändern, Fehler bitte melden.
+
 ## Lizenz
 
-Nicht kommerziell: auch keine Teile gegen Geld damit fräsen. Namensnennung `c-cnc`. Details und Ausnahmen in [LICENSE.md](LICENSE.md).
+Nicht kommerziell: auch keine Teile gegen Geld damit fräsen. Namensnennung Christian Sambol. Details und Ausnahmen in [LICENSE.md](LICENSE.md).

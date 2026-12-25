@@ -12,4 +12,4 @@ Stand 2026-12-25.
 
 Nur Halter mit den Anzugsbolzen dieser Maschine passen in die Spindel.
 
-`SPF9000-B.mch`: Maschine mit B für Fusion, ohne 3D-Modell. Kollisionen mit Tisch und Portal prüft sie deshalb **nicht**. Eine reine 3-Achs-Maschinendatei und das 3D-Modell fehlen noch.
+`SPF9000-B.mch`: Maschine mit B für Fusion, ohne 3D-Modell. Kollisionen mit Tisch und Portal prüft sie deshalb **nicht**. Eine reine 3-Achs-Maschinendatei und das 3D-Modell folgen.

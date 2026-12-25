@@ -18,3 +18,12 @@ Autodesks Post `linuxcnc` aus der Post-Bibliothek, mit:
 - Vorschubart „pro Minute“, TCP aus. `G93` rechnet der Post selbst.
 - Vor jedem Schwenken fährt Z auf Maschinenkoordinate 180: Werkzeuglänge prüfen.
 - Der Post teilt Sätze nicht nach.
+
+## NC-Programm prüfen
+
+```
+pip install numpy
+python tools/nc_pruefen.py teil.ngc --z 4
+```
+
+Liest nur. Zeigt je Operation Werkzeug, Toleranz (`G64`), Schnittwerte und Verfahrbereich. Kein Ersatz für die Simulation.

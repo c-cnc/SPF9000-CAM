@@ -1,0 +1,1126 @@
+{
+ "data": [
+  {
+   "BMC": "carbide",
+   "description": "BAP300R-40-2T (ZWEI INSERTS)",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_description": "'BAP300R-40-2T (ZWEI INSERTS)'",
+    "tool_diameter": "40 mm",
+    "tool_fluteLength": "4 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "53",
+    "tool_numberOfFlutes": "2",
+    "tool_shaftDiameter": "47 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 40,
+    "DCX": 40,
+    "HAND": true,
+    "LB": 48,
+    "LCF": 4,
+    "NOF": 2,
+    "OAL": 96,
+    "RE": 0,
+    "SFDM": 47,
+    "TA": 0,
+    "assemblyGaugeLength": 69.999,
+    "shoulder-diameter": 40,
+    "shoulder-length": 12,
+    "upper-radius": 0
+   },
+   "guid": "c04c850c-9f95-4dbf-917b-7c68080cc755",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 53,
+    "length-offset": 53,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 53,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "shaft": {
+    "segments": [
+     {
+      "height": 20,
+      "lower-diameter": 40,
+      "upper-diameter": 40
+     },
+     {
+      "height": 30,
+      "lower-diameter": 47,
+      "upper-diameter": 47
+     }
+    ],
+    "type": "shaft"
+   },
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_coolant": "'disabled'",
+       "tool_feedPerRevolution": "0.05 mm",
+       "tool_feedPerTooth": "0.1 mm",
+       "tool_feedRamp": "tool_feedCutting*0.5",
+       "tool_spindleSpeed": "8000 rpm",
+       "tool_stepdown": "1 mm",
+       "tool_stepover": "30 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.05,
+      "f_z": 0.1,
+      "guid": "c2f7241e-5f60-4e75-ba23-1411ae00f9c5",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 8000,
+      "n_ramp": 8000,
+      "name": "Aluminium",
+      "ramp-angle": 2,
+      "stepdown": 1,
+      "stepover": 30,
+      "tool-coolant": "disabled",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 1005.309649148734,
+      "v_f": 1600,
+      "v_f_leadIn": 1600,
+      "v_f_leadOut": 1600,
+      "v_f_plunge": 400,
+      "v_f_ramp": 800,
+      "v_f_transition": 1600
+     },
+     {
+      "expressions": {
+       "tool_coolant": "'disabled'",
+       "tool_feedPerRevolution": "0.05 mm",
+       "tool_feedPerTooth": "0.05 mm",
+       "tool_feedRamp": "tool_feedCutting*0.5",
+       "tool_spindleSpeed": "8000 rpm",
+       "tool_stepdown": "0.5 mm",
+       "tool_stepover": "30 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.05,
+      "f_z": 0.05,
+      "guid": "3e5bbdb2-8148-463b-9dd6-40e74f60ffef",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 8000,
+      "n_ramp": 8000,
+      "name": "Schlichten Aluminium",
+      "ramp-angle": 2,
+      "stepdown": 0.5,
+      "stepover": 30,
+      "tool-coolant": "disabled",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 1005.309649148734,
+      "v_f": 800,
+      "v_f_leadIn": 800,
+      "v_f_leadOut": 800,
+      "v_f_plunge": 400,
+      "v_f_ramp": 400,
+      "v_f_transition": 800
+     },
+     {
+      "expressions": {
+       "tool_coolant": "'mist'",
+       "tool_feedPerRevolution": "0.15 mm",
+       "tool_feedPerTooth": "0.1 mm",
+       "tool_feedRamp": "230 mmpm",
+       "tool_spindleSpeed": "1650 rpm",
+       "tool_stepdown": "1 mm",
+       "tool_stepover": "30 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.15,
+      "f_z": 0.1,
+      "guid": "9fd5d336-6319-4124-83ab-e5470cfac757",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 1650,
+      "n_ramp": 1650,
+      "name": "Stahl",
+      "ramp-angle": 2,
+      "stepdown": 1,
+      "stepover": 30,
+      "tool-coolant": "mist",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 207.3451151369264,
+      "v_f": 330,
+      "v_f_leadIn": 330,
+      "v_f_leadOut": 330,
+      "v_f_plunge": 247.49999999999991,
+      "v_f_ramp": 230,
+      "v_f_transition": 330
+     }
+    ]
+   },
+   "type": "face mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "hss",
+   "description": "",
+   "expressions": {
+    "tool_cornerRadius": "0.8 mm",
+    "tool_fluteLength": "8 mm",
+    "tool_number": "55",
+    "tool_numberOfFlutes": "4",
+    "tool_overallLength": "70 mm",
+    "tool_shaftDiameter": "50 mm",
+    "tool_shoulderLength": "8 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 50,
+    "DCX": 50,
+    "HAND": true,
+    "LB": 48,
+    "LCF": 8,
+    "NOF": 4,
+    "OAL": 70,
+    "RE": 0.8,
+    "SFDM": 50,
+    "TA": 0,
+    "assemblyGaugeLength": 48,
+    "shoulder-diameter": 50,
+    "shoulder-length": 8,
+    "upper-radius": 0
+   },
+   "guid": "49f05efe-b95d-4481-a805-a3fd1ec8b3de",
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 55,
+    "length-offset": 55,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 55,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedCutting": "5000 mmpm",
+       "tool_feedPerRevolution": "0.2 mm",
+       "tool_feedRamp": "tool_feedCutting*0.66",
+       "tool_spindleSpeed": "12000 rpm",
+       "tool_stepdown": "2.5 mm",
+       "tool_stepover": "35 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.2,
+      "f_z": 0.10416666666666669,
+      "guid": "562ed5b4-4c43-45c3-8f3c-62493ff8eca3",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 12000,
+      "n_ramp": 12000,
+      "name": "Alu",
+      "ramp-angle": 2,
+      "stepdown": 2.5,
+      "stepover": 35,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 1884.955592153876,
+      "v_f": 5000,
+      "v_f_leadIn": 5000,
+      "v_f_leadOut": 5000,
+      "v_f_plunge": 2400,
+      "v_f_ramp": 3300,
+      "v_f_transition": 5000
+     }
+    ]
+   },
+   "type": "face mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "carbide",
+   "description": "BAP300R-40-2T (EIN INSERT)",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_description": "'BAP300R-40-2T (EIN INSERT)'",
+    "tool_diameter": "40 mm",
+    "tool_fluteLength": "4 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "53",
+    "tool_numberOfFlutes": "1",
+    "tool_shaftDiameter": "47 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 40,
+    "DCX": 40,
+    "HAND": true,
+    "LB": 48,
+    "LCF": 4,
+    "NOF": 1,
+    "OAL": 96,
+    "RE": 0,
+    "SFDM": 47,
+    "TA": 0,
+    "assemblyGaugeLength": 69.999,
+    "shoulder-diameter": 40,
+    "shoulder-length": 12,
+    "upper-radius": 0
+   },
+   "guid": "1231e90d-f7b8-4e23-b771-054a45ebe13a",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 53,
+    "length-offset": 53,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 53,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "shaft": {
+    "segments": [
+     {
+      "height": 20,
+      "lower-diameter": 40,
+      "upper-diameter": 40
+     },
+     {
+      "height": 30,
+      "lower-diameter": 47,
+      "upper-diameter": 47
+     }
+    ],
+    "type": "shaft"
+   },
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_coolant": "'disabled'",
+       "tool_feedPerRevolution": "0.05 mm",
+       "tool_feedPerTooth": "0.1 mm",
+       "tool_feedRamp": "tool_feedCutting*0.5",
+       "tool_spindleSpeed": "8000 rpm",
+       "tool_stepdown": "1 mm",
+       "tool_stepover": "30 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.05,
+      "f_z": 0.1,
+      "guid": "c2f7241e-5f60-4e75-ba23-1411ae00f9c5",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 8000,
+      "n_ramp": 8000,
+      "name": "Aluminium",
+      "ramp-angle": 2,
+      "stepdown": 1,
+      "stepover": 30,
+      "tool-coolant": "disabled",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 1005.309649148734,
+      "v_f": 800,
+      "v_f_leadIn": 800,
+      "v_f_leadOut": 800,
+      "v_f_plunge": 400,
+      "v_f_ramp": 400,
+      "v_f_transition": 800
+     },
+     {
+      "expressions": {
+       "tool_coolant": "'disabled'",
+       "tool_feedPerRevolution": "0.05 mm",
+       "tool_feedPerTooth": "0.05 mm",
+       "tool_feedRamp": "tool_feedCutting*0.5",
+       "tool_spindleSpeed": "8000 rpm",
+       "tool_stepdown": "0.5 mm",
+       "tool_stepover": "30 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.05,
+      "f_z": 0.05,
+      "guid": "3e5bbdb2-8148-463b-9dd6-40e74f60ffef",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 8000,
+      "n_ramp": 8000,
+      "name": "Schlichten Aluminium",
+      "ramp-angle": 2,
+      "stepdown": 0.5,
+      "stepover": 30,
+      "tool-coolant": "disabled",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 1005.309649148734,
+      "v_f": 400,
+      "v_f_leadIn": 400,
+      "v_f_leadOut": 400,
+      "v_f_plunge": 400,
+      "v_f_ramp": 200,
+      "v_f_transition": 400
+     },
+     {
+      "expressions": {
+       "tool_coolant": "'flood'",
+       "tool_feedCutting": "320 mmpm",
+       "tool_feedPlunge": "320 mmpm",
+       "tool_feedRamp": "320 mmpm",
+       "tool_spindleSpeed": "4000 rpm",
+       "tool_stepdown": "0.2 mm",
+       "tool_stepover": "35 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.08,
+      "f_z": 0.08,
+      "guid": "ba33ea97-7f7f-4084-836e-982d81986479",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 4000,
+      "n_ramp": 4000,
+      "name": "planschlichten",
+      "ramp-angle": 2,
+      "stepdown": 0.2,
+      "stepover": 35,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 502.654824574367,
+      "v_f": 320,
+      "v_f_leadIn": 320,
+      "v_f_leadOut": 320,
+      "v_f_plunge": 320,
+      "v_f_ramp": 320,
+      "v_f_transition": 320
+     }
+    ]
+   },
+   "type": "face mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "carbide",
+   "description": "25mm 3z (bap300)",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_bodyLength": "65 mm",
+    "tool_description": "'25mm 3z (bap300)'",
+    "tool_diameter": "25 mm",
+    "tool_fluteLength": "6 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "52",
+    "tool_numberOfFlutes": "3",
+    "tool_overallLength": "130 mm",
+    "tool_shoulderLength": "49 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 25,
+    "HAND": true,
+    "LB": 65,
+    "LCF": 6,
+    "NOF": 3,
+    "OAL": 130,
+    "SFDM": 25,
+    "assemblyGaugeLength": 86.999,
+    "shoulder-diameter": 25,
+    "shoulder-length": 49
+   },
+   "guid": "75a50a0d-f931-49df-808a-af156ef2c299",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 52,
+    "length-offset": 52,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 52,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.2 mm",
+       "tool_feedPerTooth": "0.15 mm",
+       "tool_feedRamp": "tool_feedCutting *0.66",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_stepdown": "0.5 mm",
+       "tool_stepover": "24 mm",
+       "tool_surfaceSpeed": "200 mpm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.2,
+      "f_z": 0.15,
+      "guid": "1d23312a-6bec-44f0-9f15-a8e3bac784dd",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 2546.4790894703256,
+      "n_ramp": 2546.4790894703256,
+      "name": "stahl 200m/min 0.15fz",
+      "ramp-angle": 1.5,
+      "stepdown": 0.5,
+      "stepover": 24,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 200,
+      "v_f": 1145.9155902616462,
+      "v_f_leadIn": 1145.9155902616462,
+      "v_f_leadOut": 1145.9155902616462,
+      "v_f_plunge": 509.2958178940651,
+      "v_f_ramp": 756.3042895726866,
+      "v_f_transition": 1145.9155902616462
+     },
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.2 mm",
+       "tool_feedPerTooth": "0.15 mm",
+       "tool_feedRamp": "tool_feedCutting *0.66",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_stepdown": "0.5 mm",
+       "tool_stepover": "24 mm",
+       "tool_surfaceSpeed": "250 mpm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.2,
+      "f_z": 0.15,
+      "guid": "e916e46d-7837-424e-941e-c6b9abc37565",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 3183.098861837907,
+      "n_ramp": 3183.098861837907,
+      "name": "stahl 250m/min 0.15fz ",
+      "ramp-angle": 1.5,
+      "stepdown": 0.5,
+      "stepover": 24,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 250,
+      "v_f": 1432.394487827058,
+      "v_f_leadIn": 1432.394487827058,
+      "v_f_leadOut": 1432.394487827058,
+      "v_f_plunge": 636.6197723675814,
+      "v_f_ramp": 945.3803619658584,
+      "v_f_transition": 1432.394487827058
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "carbide",
+   "description": "16mm 2z (bap300)",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_bodyLength": "60 mm",
+    "tool_description": "'16mm 2z (bap300)'",
+    "tool_diameter": "16 mm",
+    "tool_fluteLength": "6 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "51",
+    "tool_numberOfFlutes": "2",
+    "tool_overallLength": "120 mm",
+    "tool_shoulderLength": "32 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 16,
+    "HAND": true,
+    "LB": 60,
+    "LCF": 6,
+    "NOF": 2,
+    "OAL": 120,
+    "SFDM": 16,
+    "assemblyGaugeLength": 81.999,
+    "shoulder-diameter": 16,
+    "shoulder-length": 32
+   },
+   "guid": "cde4b379-2670-4999-8425-ace453b5f326",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 51,
+    "length-offset": 51,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 51,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.2 mm",
+       "tool_feedPerTooth": "0.15 mm",
+       "tool_feedRamp": "tool_feedCutting *0.66",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_stepdown": "0.5 mm",
+       "tool_stepover": "23 mm",
+       "tool_surfaceSpeed": "250 mpm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.2,
+      "f_z": 0.15,
+      "guid": "e916e46d-7837-424e-941e-c6b9abc37565",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 4973.59197162173,
+      "n_ramp": 4973.59197162173,
+      "name": "stahl 250m/min 0.15fz ",
+      "ramp-angle": 1.5,
+      "stepdown": 0.5,
+      "stepover": 23,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 250,
+      "v_f": 1492.0775914865187,
+      "v_f_leadIn": 1492.0775914865187,
+      "v_f_leadOut": 1492.0775914865187,
+      "v_f_plunge": 994.718394324346,
+      "v_f_ramp": 984.7712103811024,
+      "v_f_transition": 1492.0775914865187
+     },
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.2 mm",
+       "tool_feedPerTooth": "0.15 mm",
+       "tool_feedRamp": "tool_feedCutting *0.66",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_stepdown": "0.5 mm",
+       "tool_stepover": "23 mm",
+       "tool_surfaceSpeed": "200 mpm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.2,
+      "f_z": 0.15,
+      "guid": "1d23312a-6bec-44f0-9f15-a8e3bac784dd",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 3978.873577297384,
+      "n_ramp": 3978.873577297384,
+      "name": "stahl 200m/min 0.15fz",
+      "ramp-angle": 1.5,
+      "stepdown": 0.5,
+      "stepover": 23,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 200,
+      "v_f": 1193.662073189215,
+      "v_f_leadIn": 1193.662073189215,
+      "v_f_leadOut": 1193.662073189215,
+      "v_f_plunge": 795.7747154594767,
+      "v_f_ramp": 787.816968304882,
+      "v_f_transition": 1193.662073189215
+     },
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.2 mm",
+       "tool_feedPerTooth": "0.15 mm",
+       "tool_feedRamp": "tool_feedCutting *0.66",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_spindleSpeed": "12000 rpm",
+       "tool_stepdown": "1 mm",
+       "tool_stepover": "14 mm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.2,
+      "f_z": 0.15,
+      "guid": "88228f58-79e4-4d09-9128-836d93adfa39",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 12000,
+      "n_ramp": 12000,
+      "name": "alu",
+      "ramp-angle": 1.5,
+      "stepdown": 1,
+      "stepover": 14,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 603.1857894892403,
+      "v_f": 3600,
+      "v_f_leadIn": 3600,
+      "v_f_leadOut": 3600,
+      "v_f_plunge": 2400,
+      "v_f_ramp": 2376,
+      "v_f_transition": 3600
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": ""
+  },
+  {
+   "BMC": "carbide",
+   "description": "10mm 1z (bap300)",
+   "expressions": {
+    "holder_description": "'BT30 - Blank'",
+    "tool_bodyLength": "40 mm",
+    "tool_description": "'10mm 1z (bap300)'",
+    "tool_diameter": "10 mm",
+    "tool_fluteLength": "6 mm",
+    "tool_material": "'carbide'",
+    "tool_number": "50",
+    "tool_numberOfFlutes": "1",
+    "tool_overallLength": "80 mm",
+    "tool_shoulderLength": "20 mm"
+   },
+   "geometry": {
+    "CSP": false,
+    "DC": 10,
+    "HAND": true,
+    "LB": 40,
+    "LCF": 6,
+    "NOF": 1,
+    "OAL": 80,
+    "SFDM": 10,
+    "assemblyGaugeLength": 61.999,
+    "shoulder-diameter": 10,
+    "shoulder-length": 20
+   },
+   "guid": "97863936-47cd-4abc-9cdf-2d591df8912b",
+   "holder": {
+    "description": "BT30 - Blank",
+    "expressions": {
+     "tool_description": "'BT30 - Blank'"
+    },
+    "gaugeLength": 21.999,
+    "guid": "a285a49c-054a-43fa-b5b9-1497ab92a1fb",
+    "product-id": "",
+    "product-link": "",
+    "segments": [
+     {
+      "height": 1,
+      "lower-diameter": 44,
+      "upper-diameter": 46
+     },
+     {
+      "height": 3.4,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 46,
+      "upper-diameter": 38
+     },
+     {
+      "height": 3.381,
+      "lower-diameter": 38,
+      "upper-diameter": 38
+     },
+     {
+      "height": 2.309,
+      "lower-diameter": 38,
+      "upper-diameter": 46
+     },
+     {
+      "height": 6.600000000000001,
+      "lower-diameter": 46,
+      "upper-diameter": 46
+     },
+     {
+      "height": 1,
+      "lower-diameter": 46,
+      "upper-diameter": 44
+     },
+     {
+      "height": 2,
+      "lower-diameter": 31.75000000000001,
+      "upper-diameter": 31.75000000000001
+     }
+    ],
+    "type": "holder",
+    "unit": "millimeters",
+    "vendor": ""
+   },
+   "post-process": {
+    "break-control": false,
+    "comment": "",
+    "diameter-offset": 50,
+    "length-offset": 50,
+    "live": true,
+    "manual-tool-change": false,
+    "number": 50,
+    "turret": 0
+   },
+   "product-id": "",
+   "product-link": "",
+   "start-values": {
+    "presets": [
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.2 mm",
+       "tool_feedPerTooth": "0.15 mm",
+       "tool_feedRamp": "tool_feedCutting *0.66",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_stepdown": "0.5 mm",
+       "tool_stepover": "24 mm",
+       "tool_surfaceSpeed": "200 mpm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.2,
+      "f_z": 0.15,
+      "guid": "1d23312a-6bec-44f0-9f15-a8e3bac784dd",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 6366.197723675813,
+      "n_ramp": 6366.197723675813,
+      "name": "-stahl 200m/min 0.15fz",
+      "ramp-angle": 1.5,
+      "stepdown": 0.5,
+      "stepover": 24,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 200,
+      "v_f": 954.9296585513716,
+      "v_f_leadIn": 954.9296585513716,
+      "v_f_leadOut": 954.9296585513716,
+      "v_f_plunge": 1273.2395447351626,
+      "v_f_ramp": 630.2535746439055,
+      "v_f_transition": 954.9296585513716
+     },
+     {
+      "expressions": {
+       "tool_feedPerRevolution": "0.1 mm",
+       "tool_feedPerTooth": "0.1 mm",
+       "tool_feedRamp": "tool_feedCutting *0.66",
+       "tool_rampAngle": "1.5 degrees",
+       "tool_stepdown": "0.4 mm",
+       "tool_stepover": "24 mm",
+       "tool_surfaceSpeed": "200 mpm",
+       "use_tool_stepdown": "true",
+       "use_tool_stepover": "true"
+      },
+      "f_n": 0.1,
+      "f_z": 0.1,
+      "guid": "e916e46d-7837-424e-941e-c6b9abc37565",
+      "material": {
+       "category": "all",
+       "query": "",
+       "use-hardness": false
+      },
+      "n": 6366.197723675813,
+      "n_ramp": 6366.197723675813,
+      "name": "-stahl 200m/min 0.1fz ",
+      "ramp-angle": 1.5,
+      "stepdown": 0.4,
+      "stepover": 24,
+      "tool-coolant": "flood",
+      "use-stepdown": true,
+      "use-stepover": true,
+      "v_c": 200,
+      "v_f": 636.6197723675813,
+      "v_f_leadIn": 636.6197723675813,
+      "v_f_leadOut": 636.6197723675813,
+      "v_f_plunge": 636.6197723675813,
+      "v_f_ramp": 420.16904976260366,
+      "v_f_transition": 636.6197723675813
+     }
+    ]
+   },
+   "type": "flat end mill",
+   "unit": "millimeters",
+   "vendor": ""
+  }
+ ],
+ "version": 35
+}

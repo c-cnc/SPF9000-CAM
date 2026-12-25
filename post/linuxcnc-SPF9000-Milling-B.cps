@@ -13,7 +13,7 @@
 // SPF9000: copy of linuxcnc-SPF9000-Milling.cps for the rotary table B (about Y). All changes are marked "SPF9000 B".
 // Explanation and limits: post/README.md. NOT YET RUN ON THE MACHINE. No warranty.
 /*
-Required Notice: Copyright (c) 2026 c-cnc (https://github.com/c-cnc)
+Required Notice: Copyright (c) 2026 Christian Sambol (https://github.com/c-cnc)
 The changes to the Autodesk post (marked "SPF9000 B") are licensed under PolyForm Noncommercial 1.0.0,
 https://polyformproject.org/licenses/noncommercial/1.0.0
 Everything else is Copyright Autodesk, see the notice at the top. See LICENSE.md.
